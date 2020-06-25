@@ -14,6 +14,7 @@ bouseux	bouseux	N	paysan
 branquignol	branquignol	A	incompétent
 bricheton	bricheton	N	pain
 ```
+Please read the [list of part-of-speech tags](Part-of-speech-tags) to find out what they refer to.
 
 # Acknowledgments
 Acknowledgments to resource [*L’argot avec Bob*](https://www.languefrancaise.net/Bob/Introduction) that helped building this lexicon.
