@@ -1,0 +1,1 @@
+**Location:** `static/ne.txt`
