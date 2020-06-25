@@ -1,1 +1,20 @@
 **Location:** `static/index.txt`
+
+# Structure
+
+This file is a collection of metadata about the episodes. In order, the metadata are:
+1. title
+2. season number
+3. episode number in the season
+4. alias of the transcriber
+5. the source
+
+# Example
+
+In this extract, *De retour de Judée* is the 27th episode of the first season. It has been transcribed by Holly95 on *Hypnoweb*:
+```
+les-nocturnales	05	19	Ellielove	Hypnoweb
+de-retour-de-judee	01	27	Holly95	Hypnoweb
+le-temps-des-secrets	02	96	Aelis	Hypnoweb
+le-dialogue-de-paix-ii	03	42	Merlinelo	Hypnoweb
+```
