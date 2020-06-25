@@ -1,5 +1,11 @@
-*Corpus Kaamelott* is a collection of screenplays from the French TV show [*Kaamelott*](https://fr.wikipedia.org/wiki/Kaamelott) in text format. They originally result from the scraping of the [*Hypnoweb* website](https://www.hypnoweb.net/).
+*Corpus Kaamelott* is a collection of screenplays from the French TV show [*Kaamelott*](https://fr.wikipedia.org/wiki/Kaamelott). They originally result from the scraping of the [*Hypnoweb* website](https://www.hypnoweb.net/). All screenplays have been tokenized, lemmatized and annotated with automatic methods:
+- **number of screenplays:** 400
+- **number of sentences:** 
+- **number of tokens:** 
+- **multiple formats** (v0.4: text, tagged)
 
-At this time, the corpus is available in text format.
-
-**Number of screenplays:** 400
+The corpus is distributed along with many resources:
+- a lexicon of French slang used in the screenplays;
+- a list of named entities;
+- a directory of the characters in the TV show;
+- a list of all the episodes.
