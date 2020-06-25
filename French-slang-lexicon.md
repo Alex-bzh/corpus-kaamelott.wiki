@@ -1,5 +1,14 @@
-Many cues in the show contains expressions borrowed to French slang. They have been automatically identified and indexed in a file in `static/slang.txt`. This file is in tabulation-separated values. The columns are, in order:
+**Location:** `static/slang.txt`
+
+Many cues in the show contains expressions borrowed to French slang. They have been automatically identified and indexed in a file in tabulation-separated values. The columns are, in order:
 1. word-form
 2. lemma
-3. POS
+3. part-of-speech tag
 4. brief translation in regular French
+
+In this extract, the word-form *bricheton* is a noun (*N*) used to designate bread (*pain*):
+```
+bouseux	bouseux	N	paysan
+branquignol	branquignol	ADJ	incompétent
+bricheton	bricheton	N	pain
+```
