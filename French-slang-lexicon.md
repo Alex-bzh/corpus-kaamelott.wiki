@@ -1,6 +1,6 @@
 **Location:** `static/slang.txt`
 
-Many cues in the show contains expressions borrowed to French slang. They have been automatically identified and indexed in a file in tabulation-separated values. The columns are, in order:
+Many cues in the show contains expressions borrowed to French slang. They have been automatically identified and indexed in a file in tabulation-separated values then manually validated. The columns are, in order:
 1. word-form
 2. lemma
 3. part-of-speech tag
