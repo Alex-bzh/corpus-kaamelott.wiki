@@ -5,7 +5,7 @@
 - **multiple formats** (v0.4: text, tagged)
 
 The corpus is distributed along with many resources:
-- a lexicon of French slang used in the screenplays;
+- a [lexicon of French slang](French-slang-lexicon) used in the screenplays;
 - a list of named entities;
 - a directory of the characters in the TV show;
 - a list of all the episodes.
