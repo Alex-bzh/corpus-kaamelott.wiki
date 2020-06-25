@@ -1,3 +1,5 @@
+# POS tags
+
 The tags that identify the lexical category of a word-form are herited from the [*French Treebank*](http://ftb.linguist.univ-paris-diderot.fr):
 - `A` (adjective)
 - `Adv` (adverb)
@@ -12,3 +14,6 @@ The tags that identify the lexical category of a word-form are herited from the 
 - `PRO` (strong pronoun)
 - `V` (verb)
 - `PONCT` (punctuation mark)
+
+# Credits
+
