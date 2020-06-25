@@ -6,7 +6,7 @@
 
 The corpus is distributed along with many resources:
 - a [directory of characters](Directory-of-characters) in Kaamelott;
-- a list of all the episodes transcribed on *Hypnoweb*;
+- a [list of all the episodes](List-of-episodes) transcribed on *Hypnoweb*;
 - a collection of metadata about the original screenplays scraped from Hypnoweb;
 - a list of named entities;
 - a [lexicon of French slang](French-slang-lexicon) used in the screenplays.
