@@ -17,3 +17,4 @@ The tags that identify the lexical category of a word-form are herited from the 
 
 # Credits
 
+Abeillé, Anne, Clément, L., Toussenel, F. – "Building a treebank for French". In Abeillé, Anne (ed.) *Treebanks*. – Dordrecht : Kluwer, 2003. – p. 165-187.
