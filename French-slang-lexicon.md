@@ -12,3 +12,5 @@ bouseux	bouseux	N	paysan
 branquignol	branquignol	ADJ	incompétent
 bricheton	bricheton	N	pain
 ```
+
+Acknowledgments to resource [*L’argot avec Bob*](https://www.languefrancaise.net/Bob/Introduction) that helped building this lexicon.
