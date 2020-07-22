@@ -2,7 +2,7 @@
 
 The tags that identify the lexical category of a word-form are herited from the [*French Treebank*](http://ftb.linguist.univ-paris-diderot.fr):
 - `A` (adjective)
-- `Adv` (adverb)
+- `ADV` (adverb)
 - `C` (conjunction)
 - `Cl` (weak clitic pronoun)
 - `D` (determiner)
