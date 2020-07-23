@@ -5,6 +5,7 @@
 - **multiple formats** (v0.4: text, tagged)
 
 The corpus is distributed along with many resources:
+- a [directory of actors](Directory-of-actors);
 - a [directory of characters](Directory-of-characters) in Kaamelott;
 - a [list of all the episodes](List-of-episodes) transcribed on *Hypnoweb*;
 - a [collection of metadata](Metadata) about the original screenplays scraped from Hypnoweb;
