@@ -6,8 +6,9 @@ This file is a collection of metadata about the episodes. In order, the metadata
 1. title
 2. season number
 3. episode number in the season
-4. alias of the transcriber
-5. the source
+4. year of production
+5. alias of the transcriber
+6. the source
 
 # Example
 
