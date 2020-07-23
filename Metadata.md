@@ -12,10 +12,10 @@ This file is a collection of metadata about the episodes. In order, the metadata
 
 # Example
 
-In this extract, *De retour de Judée* is the 27th episode of the first season. It has been transcribed by Holly95 on *Hypnoweb*:
+In this extract, *De retour de Judée*, produced in 2004, is the 27th episode of the first season. It has been transcribed by Holly95 on *Hypnoweb*:
 ```
-les-nocturnales	05	19	Ellielove	Hypnoweb
-de-retour-de-judee	01	27	Holly95	Hypnoweb
-le-temps-des-secrets	02	96	Aelis	Hypnoweb
-le-dialogue-de-paix-ii	03	42	Merlinelo	Hypnoweb
+de-retour-de-judee	01	27	2004	Holly95	Hypnoweb
+le-temps-des-secrets	02	96	2005	Aelis	Hypnoweb
+le-dialogue-de-paix-ii	03	42	2005	Merlinelo	Hypnoweb
+vox-populi-ii	02	84	2005	Aelis	Hypnoweb
 ```
