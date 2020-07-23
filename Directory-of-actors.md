@@ -3,7 +3,7 @@
 # Structure
 
 This directory makes a link between the characters of the show and the actors who play them. The three columns, separated by a tabulation, are in order:
-1. name of the character as it appears in the authority file;
+1. name of the character as it appears in the [authority file](Directory-of-characters);
 2. a unique identifier;
 3. name of the actor.
 
