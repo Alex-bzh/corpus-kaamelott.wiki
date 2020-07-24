@@ -10,10 +10,10 @@ This directory makes a link between the characters of the show and the actors wh
 
 # Example
 
-In the example below, the character Narsès is interpreted by Denis Maréchal and it has been given the identifier *narses*:
+In the example below, the character Narsès appears in the first season, episode 75. He is interpreted by Denis Maréchal and he has been given the identifier *narses*:
 
 ```
-Narsès	narses	Denis Maréchal
-Nathair	nathair	Luc Chambon
-Nessa	nessa	Valérie Kéruzoré
+Narsès	narses	Denis Maréchal	S01E75
+Nathair	nathair	Luc Chambon	S04E32;S04E20
+Nessa	nessa	Valérie Kéruzoré	S04E30;S05E17;S05E20;S05E01;S05E28
 ```
