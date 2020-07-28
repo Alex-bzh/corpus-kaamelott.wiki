@@ -1,6 +1,6 @@
 *Corpus Kaamelott* is a collection of screenplays from the French TV show [*Kaamelott*](https://fr.wikipedia.org/wiki/Kaamelott). They originally result from the scraping of the [*Hypnoweb* website](https://www.hypnoweb.net/). All screenplays have been tokenized, lemmatized and annotated with automatic methods:
 - **number of screenplays:** 400
-- **number of sentences:** 26 032
+- **number of sentences:** 39 217
 - **number of tokens:** 406 966
 - **multiple formats** (v0.4: text, tagged)
 
