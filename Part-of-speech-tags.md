@@ -1,6 +1,6 @@
 # POS tags
 
-The tags that identify the lexical category of a word-form are herited from the [*French Treebank*](http://ftb.linguist.univ-paris-diderot.fr):
+The tags that identify the lexical category of a word-form are herited from the [*French Treebank*](http://ftb.llf-paris.fr):
 - `A` (adjective)
 - `ADV` (adverb)
 - `C` (conjunction)
