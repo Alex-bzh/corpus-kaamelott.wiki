@@ -41,4 +41,5 @@ Display a screenplay in tagged format:
 tagged = kaam.tagged_corpus('S03E10-l-ankou.pos')
 for cues in tagged.values():
     print(cues)
+#[('Demetra', [[('Il', 'CL'), ('y', 'CL'), ('a', 'V'), ('quelque', 'D'), ('chose', 'N'), ('qui', 'PRO'), ('va', 'V'), ('pas', 'ADV'), ('?', 'PONCT')]]), …]
 ```
