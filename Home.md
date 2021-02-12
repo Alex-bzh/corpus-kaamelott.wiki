@@ -10,6 +10,7 @@ The corpus is distributed along with many resources:
 - a [list of all the episodes](List-of-episodes) transcribed on *Hypnoweb*;
 - a [collection of metadata](Metadata) about the original screenplays scraped from Hypnoweb;
 - a [list of named entities](Named-entities);
-- a [lexicon of French slang](French-slang-lexicon) used in the screenplays.
+- a [lexicon of French slang](French-slang-lexicon) used in the screenplays;
+- a [map]() between the POS-tags used in the corpus and the universal tagset.
 
 There is also a custom Python class designed to work with NLTK: [KaamelottCorpusReader](KaamelottCorpusReader).
