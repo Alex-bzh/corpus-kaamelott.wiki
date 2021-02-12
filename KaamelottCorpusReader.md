@@ -3,6 +3,7 @@ The KaamelottCorpusReader class is based on the NLTK CorpusReader API to easily 
 Load the class and call a new instance:
 ```py
 from KaamelottCorpusReader import KaamelottCorpusReader
+
 kaam = KaamelottCorpusReader('./tagged', r'.*\.pos')
 ```
 
@@ -39,7 +40,8 @@ kaam.sents('S03E10-l-ankou.pos')
 Display a screenplay in tagged format:
 ```py
 tagged = kaam.tagged_corpus('S03E10-l-ankou.pos')
+
 for cues in tagged.values():
     print(cues)
-#[('Demetra', [[('Il', 'CL'), ('y', 'CL'), ('a', 'V'), ('quelque', 'D'), ('chose', 'N'), ('qui', 'PRO'), ('va', 'V'), ('pas', 'ADV'), ('?', 'PONCT')]]), …]
+# [('Demetra', [[('Il', 'CL'), ('y', 'CL'), ('a', 'V'), ('quelque', 'D'), ('chose', 'N'),…]]), …]
 ```
