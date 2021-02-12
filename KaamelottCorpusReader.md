@@ -31,17 +31,17 @@ kaam.sents('S03E10-l-ankou.pos')
 # ['Il y a quelque chose qui va pas ?', 'Il était même pas vieux.', …]
 ```
 
-Display a list:
-```py
-kaam.sents('S03E10-l-ankou.pos')
-# ['Il y a quelque chose qui va pas ?', 'Il était même pas vieux.', …]
-```
-
-Display a screenplay in tagged format:
+Display a screenplay in tagged format (the speakers are preserved):
 ```py
 tagged = kaam.tagged_corpus('S03E10-l-ankou.pos')
 
 for cues in tagged.values():
     print(cues)
 # [('Demetra', [[('Il', 'CL'), ('y', 'CL'), ('a', 'V'), ('quelque', 'D'), ('chose', 'N'),…]]), …]
+```
+
+Display the list of words in a screenplay, along with their tag:
+```py
+kaam.tagged_sents('S03E10-l-ankou.pos')
+# [[('Il', 'CL'), ('y', 'CL'), ('a', 'V'), ('quelque', 'D'), ('chose', 'N'), ('qui', 'PRO'), …], …]
 ```
