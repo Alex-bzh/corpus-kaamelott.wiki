@@ -28,8 +28,8 @@ The tags that identify the lexical category of a word-form are herited from the 
 - `VIMP` (imperative tense)
 - `VINF` (infinitive)
 - `VPP` (past participle)
-- `VPR` ()
-- `VS` ()
+- `VPR` (present participle)
+- `VS` (subjunctive)
 
 # Credits
 
