@@ -1,15 +1,15 @@
 # POS tags
 
 The tags that identify the lexical category of a word-form are herited from the [*French Treebank*](http://ftb.llf-paris.fr):
-- `ADJ` (Adjective)
+- `ADJ` (adjective)
 - `ADJWH` ()
 - `ADV` (adverb)
 - `ADVWH` ()
-- `CC` ()
-- `CLO` ()
+- `CC` (coordinating conjunction)
+- `CLO` (object clitic pronoun)
 - `CLR` ()
-- `CLS` ()
-- `CS` (conjunction of subordination)
+- `CLS` (subject clitic pronoun)
+- `CS` (subordinating conjunction)
 - `DET` (determiner)
 - `DETWH` ()
 - `ET` (foreign word)
