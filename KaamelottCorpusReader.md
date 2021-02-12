@@ -10,12 +10,22 @@ Call a new instance:
 kaam = KaamelottCorpusReader.KaamelottCorpusReader('./tagged', r'.*\.pos')
 ```
 
-Get the identifiers of all the scripts:
+Get the identifiers of all the screenplays:
 ```py
 kaam.fileids()
 ```
 
-Print the script in raw format:
+Display the screenplay in raw format:
 ```py
 kaam.raw('S03E10-l-ankou.pos')
+```
+
+Display a list of words:
+```py
+kaam.words('S03E10-l-ankou.pos')
+```
+
+Display a list of sents:
+```py
+kaam.sents('S03E10-l-ankou.pos')
 ```
