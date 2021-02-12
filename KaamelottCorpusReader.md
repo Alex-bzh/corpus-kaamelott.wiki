@@ -2,17 +2,18 @@ The KaamelottCorpusReader class is based on the NLTK CorpusReader API to manipul
 
 Load the class:
 ```py
-import KaamelottCorpusReader
+>>> from KaamelottCorpusReader import KaamelottCorpusReader
 ```
 
 Call a new instance:
 ```py
-kaam = KaamelottCorpusReader.KaamelottCorpusReader('./tagged', r'.*\.pos')
+>>> kaam = KaamelottCorpusReader('./tagged', r'.*\.pos')
 ```
 
 Get the identifiers of all the screenplays:
 ```py
-kaam.fileids()
+>>> kaam.fileids()
+['S01E01-heat.pos', 'S01E02-la-tarte-aux-myrtilles.pos', 'S01E03-la-table-de-breccan.pos'…]
 ```
 
 Display the screenplay in raw format:
