@@ -7,6 +7,7 @@ Each tag used in the Kaamelott corpus finds its correspondence in different tags
 1. the FTB tagset
 2. the French TreeTagger tagset
 3. the Universal tagset
+4. the WordNet tagset
 
 # Example
 
