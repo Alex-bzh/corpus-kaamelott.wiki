@@ -2,7 +2,11 @@
 
 # Structure
 
-Each tag used in the Kaamelott corpus finds its correspondence in different tagsets. The columns are, in order:
+Each tag used in the Kaamelott corpus finds its correspondence in different tagsets. The columns refer, in order, to the following tagsets:
+
+1. the FTB tagset
+2. the French TreeTagger tagset
+3. the Universal tagset
 
 # Example
 
