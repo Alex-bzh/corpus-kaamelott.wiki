@@ -10,9 +10,16 @@ Each tag used in the Kaamelott corpus finds its correspondence in different tags
 4. the [Universal tagset](http://www.lrec-conf.org/proceedings/lrec2012/pdf/274_Paper.pdf)
 
 Some arbitrations have proved to be necessary:
-
+- `X` tag, which is part of the Universal tagset but is absent from TreeTagger and FrMG tagsets, has been applied to map two categories:
+  - `ET`
+  - `PREF`
 
 # Example
+```txt
+CC	KON	coo	CCONJ
+CLO	PRO:PER	cla	PRON
+CLR	PRO:PER	clr	PRON
+```
 
 # POS tags
 
