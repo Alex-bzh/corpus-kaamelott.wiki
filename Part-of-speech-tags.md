@@ -4,10 +4,13 @@
 
 Each tag used in the Kaamelott corpus finds its correspondence in different tagsets. The columns refer, in order, to the following tagsets:
 
-1. the FTB tagset
-2. the French TreeTagger tagset
-3. the Universal tagset
-4. the WordNet tagset
+1. the FTB tagset (see below)
+2. the [French TreeTagger tagset]()
+3. the [FrMG tagset](http://alpage.inria.fr/frmgwiki/content/tagset-frmg)
+4. the [Universal tagset](http://www.lrec-conf.org/proceedings/lrec2012/pdf/274_Paper.pdf)
+
+Some arbitrations have proved to be necessary:
+
 
 # Example
 
@@ -43,6 +46,8 @@ The tags that identify the lexical category of a word-form are herited from the 
 - `VPP` (past participle)
 - `VPR` (present participle)
 - `VS` (subjunctive)
+
+To know more about the choices made, please read the [FTB documentation](http://ftb.llf-paris.fr/fichiers/public/guide-morphosynt.pdf).
 
 # Credits
 
