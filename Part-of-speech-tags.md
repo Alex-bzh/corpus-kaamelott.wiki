@@ -13,13 +13,24 @@ Some arbitrations have proved to be necessary:
 - `X` tag, which is part of the Universal tagset but is absent from TreeTagger and FrMG tagsets, has been applied to map two categories:
   - `ET`
   - `PREF`
+- As the TreeTagger tagset does not include a general `VER` tag to identify conjugated verbs, the `V` tag has been map with `VER:pres` (present tense) by default. This choice is justified by the fact that most of the cues in the screenplays use the present tense.
+- A similar choice was made to identify verbs in the subjunctive. In the FTB tagset, both imperfect and subjunctive present are tagged with `VS`. As they cannot be dissociated, we have chosen to pair them with the `VER:subp` (subjunctive present).
 
 # Example
+
 ```txt
 CC	KON	coo	CCONJ
 CLO	PRO:PER	cla	PRON
 CLR	PRO:PER	clr	PRON
 ```
+
+Consider the following sentence:
+
+```txt
+Je/CLS vous/CLO demande/V quand/CS même/ADV pas/ADV de/P manger/VINF des/DET briques/NC ./PONCT
+```
+
+Thanks to the tagset map, we should pair the object clitic pronoun (CLO) *vous* with the `PRO:PER`tag in a TreeTagger context.
 
 # POS tags
 
