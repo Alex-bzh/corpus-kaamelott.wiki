@@ -1,3 +1,9 @@
+**Location:** `static/tagset_map.txt`
+
+# Structure
+
+# Example
+
 # POS tags
 
 The tags that identify the lexical category of a word-form are herited from the [*French Treebank*](http://ftb.llf-paris.fr):
@@ -30,10 +36,6 @@ The tags that identify the lexical category of a word-form are herited from the 
 - `VPP` (past participle)
 - `VPR` (present participle)
 - `VS` (subjunctive)
-
-# Tagset mapping
-
-A correspondance between these tags
 
 # Credits
 
