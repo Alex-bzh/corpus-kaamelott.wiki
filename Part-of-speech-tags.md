@@ -2,11 +2,7 @@
 
 # Structure
 
-Each tag used in the Kaamelott corpus finds its correspondence in different tagsets. The name of fields are:
-- `ftb`: the tag 
-- `fr`: 
-- `univ`: 
-- `wn`: *WordNet* tagset
+Each tag used in the Kaamelott corpus finds its correspondence in different tagsets. The columns are, in order:
 
 # Example
 
