@@ -37,17 +37,17 @@ tagged = kaam.tagged_corpus('S03E10-l-ankou.pos')
 
 for cues in tagged.values():
     print(cues)
-# [('Demetra', [[('Il', 'CL'), ('y', 'CL'), ('a', 'V'), ('quelque', 'D'), ('chose', 'N'),…]]), …]
+# [('Demetra', [[('Il', 'CLS'), ('y', 'CLO'), ('a', 'V'), ('quelque', 'DET'), ('chose', 'NC'),…]]), …]
 ```
 
 Display the list of words in a screenplay, along with their tags:
 ```py
 kaam.tagged_words('S03E10-l-ankou.pos')
-# [('Il', 'CL'), ('y', 'CL'), ('a', 'V'), ('quelque', 'D'), ('chose', 'N'), ('qui', 'PRO'), …]
+# [('Il', 'CLS'), ('y', 'CLO'), ('a', 'V'), ('quelque', 'DET'), ('chose', 'NC'), ('qui', 'PROREL'), …]
 ```
 
 Display the list of tagged sents in a screenplay:
 ```py
 kaam.tagged_sents('S03E10-l-ankou.pos')
-# [[('Il', 'CL'), ('y', 'CL'), ('a', 'V'), ('quelque', 'D'), ('chose', 'N'), ('qui', 'PRO'), …], …]
+# [[('Il', 'CLS'), ('y', 'CLO'), ('a', 'V'), ('quelque', 'DET'), ('chose', 'NC'), ('qui', 'PROREL'), …], …]
 ```
