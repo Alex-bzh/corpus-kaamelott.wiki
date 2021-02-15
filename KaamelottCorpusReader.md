@@ -16,7 +16,7 @@ kaam.fileids()
 Display a screenplay in raw format:
 ```py
 kaam.raw('S01E01-heat.pos')
-# Karadoc\tBon, je vais essayer de trouver un petit lièvre pour ce soir parce qu'il commence à faire faim !\nBohort\tJe me demande comment vous faites, moi je serais incapable de trouver de quoi manger dans la forêt.\n
+# Karadoc\tBon, je vais essayer de trouver un petit lièvre pour ce soir parce qu'il commence à faire faim !\nBohort\tJe me demande…
 ```
 
 Display a list of words:
