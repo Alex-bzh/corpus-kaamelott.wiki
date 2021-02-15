@@ -21,13 +21,13 @@ kaam.raw('S01E01-heat.pos')
 
 Display a list of words:
 ```py
-kaam.words('S03E10-l-ankou.pos')
-# ['Il', 'y', 'a', 'quelque', 'chose', 'qui', 'va', 'pas', …]
+kaam.words('S01E01-heat.poss')
+# ['Bon', ',', 'je', 'vais', 'essayer', 'de', 'trouver', 'un', 'petit', 'lièvre', …]
 ```
 
 Display a list of sents:
 ```py
-kaam.sents('S03E10-l-ankou.pos')
+kaam.sents('S01E01-heat.pos')
 # ['Il y a quelque chose qui va pas ?', 'Il était même pas vieux.', …]
 ```
 
