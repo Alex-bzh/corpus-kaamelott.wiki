@@ -43,7 +43,7 @@ for cues in tagged.values():
 Display the list of words in a screenplay, along with their tags:
 ```py
 kaam.tagged_words('S01E01-heat.pos')
-# [('Bon', 'ADJ', 'bon'), (',', 'PONCT', ','), ('je', 'CLS', 'il'), ('vais', 'V', 'aller'), ('essayer', 'VINF', 'essayer'), …]
+# [('Bon', 'ADJ', 'bon'), (',', 'PONCT', ','), ('je', 'CLS', 'il'), ('vais', 'V', 'aller'), …]
 ```
 
 Display the list of tagged sents in a screenplay:
