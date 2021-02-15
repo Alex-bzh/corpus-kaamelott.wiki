@@ -28,26 +28,26 @@ kaam.words('S01E01-heat.poss')
 Display a list of sents:
 ```py
 kaam.sents('S01E01-heat.pos')
-# ['Il y a quelque chose qui va pas ?', 'Il était même pas vieux.', …]
+# ["Bon, je vais essayer de trouver un petit lièvre pour ce soir parce qu'il commence à faire faim !", 'Je me demande…', …]
 ```
 
 Display a screenplay in tagged format (the speakers are preserved):
 ```py
-tagged = kaam.tagged_corpus('S03E10-l-ankou.pos')
+tagged = kaam.tagged_corpus('S01E01-heat.pos')
 
 for cues in tagged.values():
     print(cues)
-# [('Demetra', [[('Il', 'CLS'), ('y', 'CLO'), ('a', 'V'), ('quelque', 'DET'), ('chose', 'NC'),…]]), …]
+# [('Karadoc', [[('Bon', 'ADJ', 'bon'), (',', 'PONCT', ','), ('je', 'CLS', 'il'), ('vais', 'V', 'aller'),…]]), …]
 ```
 
 Display the list of words in a screenplay, along with their tags:
 ```py
-kaam.tagged_words('S03E10-l-ankou.pos')
-# [('Il', 'CLS'), ('y', 'CLO'), ('a', 'V'), ('quelque', 'DET'), ('chose', 'NC'), ('qui', 'PROREL'), …]
+kaam.tagged_words('S01E01-heat.pos')
+# [('Bon', 'ADJ', 'bon'), (',', 'PONCT', ','), ('je', 'CLS', 'il'), ('vais', 'V', 'aller'), ('essayer', 'VINF', 'essayer'), …]
 ```
 
 Display the list of tagged sents in a screenplay:
 ```py
-kaam.tagged_sents('S03E10-l-ankou.pos')
-# [[('Il', 'CLS'), ('y', 'CLO'), ('a', 'V'), ('quelque', 'DET'), ('chose', 'NC'), ('qui', 'PROREL'), …], …]
+kaam.tagged_sents('S01E01-heat.pos')
+# [[('Bon', 'ADJ', 'bon'), (',', 'PONCT', ','), ('je', 'CLS', 'il'), ('vais', 'V', 'aller'), …], …]
 ```
