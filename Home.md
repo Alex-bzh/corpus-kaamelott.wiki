@@ -3,6 +3,7 @@
 - **number of sentences:** 39.217
 - **number of tokens:** 392.142
 - **multiple formats** (v0.5: text, tagged)
+- **character set:** UTF-8
 
 The corpus is distributed along with many resources:
 - a [directory of actors](Directory-of-actors);
