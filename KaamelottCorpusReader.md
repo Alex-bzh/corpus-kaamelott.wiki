@@ -21,7 +21,7 @@ kaam.raw('S01E01-heat.pos')
 
 Display a list of words:
 ```py
-kaam.words('S01E01-heat.poss')
+kaam.words('S01E01-heat.pos')
 # ['Bon', ',', 'je', 'vais', 'essayer', 'de', 'trouver', 'un', 'petit', 'lièvre', …]
 ```
 
