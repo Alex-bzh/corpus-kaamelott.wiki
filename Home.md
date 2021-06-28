@@ -2,7 +2,7 @@
 - **number of screenplays:** 400
 - **number of sentences:** 39.217
 - **number of tokens:** 392.142
-- **multiple formats** (v0.5: text, tagged)
+- **multiple formats** (v0.6: text, tagged, XML-TEI)
 - **character set:** UTF-8
 
 The corpus is distributed along with many resources:
